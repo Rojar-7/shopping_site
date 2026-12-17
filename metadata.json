@@ -1,0 +1,6 @@
+{
+  "name": "VOGUE – Fashion Store",
+  "description": "A minimalist luxury fashion storefront featuring curated menswear, womenswear, and leather accessories.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

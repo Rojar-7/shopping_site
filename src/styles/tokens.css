@@ -1,0 +1,20 @@
+:root {
+  /* Palette: Black, White, Warm Cream, Beige, Subtle Grey */
+  --vogue-black: #111111;
+  --vogue-charcoal: #262626;
+  --vogue-white: #ffffff;
+  --vogue-cream: #f7f4ef;
+  --vogue-beige: #ede7dd;
+  --vogue-stone: #dfd8ce;
+  --vogue-grey-muted: #6b655e;
+  --vogue-grey-subtle: #a39d94;
+
+  /* Typography */
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Motion */
+  --ease-editorial: cubic-bezier(0.16, 1, 0.3, 1);
+  --duration-fast: 180ms;
+  --duration-medium: 280ms;
+}
